@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.liveforge.mobile.streamalpha",
+      "sha256_cert_fingerprints": [
+        "E8:D1:FB:59:F8:E4:11:23:5A:6A:4D:A3:8F:5C:A1:EA:11:F1:A3:14:12:E9:DD:62:8C:D7:57:D9:3B:96:48:26"
+      ]
+    }
+  }
+]
